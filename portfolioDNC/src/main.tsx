@@ -6,7 +6,7 @@ import { GlobalStyle } from './styles/global.styles.ts'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <GlobalStyle />
+    {/* <GlobalStyle /> */}
     <App />
   </StrictMode>,
 )
